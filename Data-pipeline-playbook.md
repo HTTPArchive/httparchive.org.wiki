@@ -28,7 +28,7 @@ If the HAR files are all safely stored in their Google Cloud Storage bucket, we 
 
 1. Delete all existing HAR-based tables for the given crawl
     - Go to BigQuery
-    - Search= for the table name (eg `2021_12_01_mobile`)
+    - Search for the table name (eg `2021_12_01_mobile`)
     - Select all tables from HAR-based datasets
     - Select "Delete Table" from the BigQuery UI
 2. Rerun the script
